@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "provenance": "MRA R9B offline checkpoint reference map. Static display reference only; never restore evidence and never a success source.",
+  "checkpoints": [
+    {
+      "id": "0x1308",
+      "name": "update_madea",
+      "kind": "firmware",
+      "englishReferenceName": "HDMI conversion firmware",
+      "chineseReferenceName": "HDMI 转换固件"
+    },
+    {
+      "id": "0x60E",
+      "name": "update_nand",
+      "kind": "firmware",
+      "englishReferenceName": "NAND firmware",
+      "chineseReferenceName": "NAND 固件"
+    },
+    {
+      "id": "0x609",
+      "name": "update_sep",
+      "kind": "firmware",
+      "englishReferenceName": "SEP firmware",
+      "chineseReferenceName": "SEP 固件"
+    },
+    {
+      "id": "0x0635",
+      "name": "update_device_firmware",
+      "kind": "container",
+      "englishReferenceName": "device firmware container",
+      "chineseReferenceName": "设备固件容器"
+    },
+    {
+      "id": "0x067B",
+      "name": "perform_restore_installing",
+      "kind": "container",
+      "englishReferenceName": "restore installation container",
+      "chineseReferenceName": "系统安装容器"
+    }
+  ],
+  "parentContainers": [
+    {
+      "id": "0x0635",
+      "name": "update_device_firmware"
+    },
+    {
+      "id": "0x067B",
+      "name": "perform_restore_installing"
+    }
+  ]
+}

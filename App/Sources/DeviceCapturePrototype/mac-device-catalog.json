@@ -1,0 +1,1232 @@
+{
+  "schema_version": 1,
+  "generated_from": [
+    "mac-hardware-identity.v1.json",
+    "mac-model-catalog.v2.json"
+  ],
+  "source_note": "Derived from the checkout fixed libirecovery-backed public hardware table; display-only, not hardware validation. ADP excluded (Developer Transition Kit, not a shipping Mac).",
+  "record_count": 81,
+  "adp_policy": "excluded",
+  "records": [
+    {
+      "cpid": 24576,
+      "bdid": 8,
+      "identifier": "MacBookPro18,3",
+      "aNumbers": [
+        "A2442"
+      ],
+      "displayName": "MacBook Pro (14-inch, 2021)",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j314sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L435",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24576,
+      "bdid": 10,
+      "identifier": "MacBookPro18,1",
+      "aNumbers": [
+        "A2485"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2021)",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j316sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L433",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24577,
+      "bdid": 4,
+      "identifier": "Mac13,1",
+      "aNumbers": [
+        "A2615"
+      ],
+      "displayName": "Mac Studio (2022) · M1 Max",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j375cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L440",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24577,
+      "bdid": 8,
+      "identifier": "MacBookPro18,4",
+      "aNumbers": [
+        "A2442"
+      ],
+      "displayName": "MacBook Pro (14-inch, 2021)",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j314cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L436",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24577,
+      "bdid": 10,
+      "identifier": "MacBookPro18,2",
+      "aNumbers": [
+        "A2485"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2021)",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j316cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L434",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24578,
+      "bdid": 12,
+      "identifier": "Mac13,2",
+      "aNumbers": [
+        "A2615"
+      ],
+      "displayName": "Mac Studio (2022) · M1 Ultra",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j375dap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L441",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24608,
+      "bdid": 2,
+      "identifier": "Mac14,12",
+      "aNumbers": [
+        "A2816"
+      ],
+      "displayName": "Mac mini (2023) · M2 Pro",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j474sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L450",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24608,
+      "bdid": 4,
+      "identifier": "Mac14,9",
+      "aNumbers": [
+        "A2779"
+      ],
+      "displayName": "MacBook Pro (14-inch, 2023)",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j414sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L448",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24608,
+      "bdid": 6,
+      "identifier": "Mac14,10",
+      "aNumbers": [
+        "A2780"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2023)",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j416sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L449",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24609,
+      "bdid": 4,
+      "identifier": "Mac14,5",
+      "aNumbers": [
+        "A2779"
+      ],
+      "displayName": "MacBook Pro (14-inch, 2023)",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j414cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L445",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24609,
+      "bdid": 6,
+      "identifier": "Mac14,6",
+      "aNumbers": [
+        "A2780"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2023)",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j416cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L446",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24609,
+      "bdid": 10,
+      "identifier": "Mac14,13",
+      "aNumbers": [
+        "A2901"
+      ],
+      "displayName": "Mac Studio (2023) · M2 Max",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j475cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L451",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24610,
+      "bdid": 8,
+      "identifier": "Mac14,8",
+      "aNumbers": [
+        "A2786",
+        "A2787"
+      ],
+      "displayName": "Mac Pro (Rack, 2023)",
+      "chipFamily": "Apple Silicon",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j180dap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L447",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24610,
+      "bdid": 10,
+      "identifier": "Mac14,14",
+      "aNumbers": [
+        "A2901"
+      ],
+      "displayName": "Mac Studio (2023) · M2 Ultra",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j475dap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L452",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24624,
+      "bdid": 4,
+      "identifier": "Mac15,6",
+      "aNumbers": [
+        "A2992"
+      ],
+      "displayName": "MacBook Pro (14-inch, Nov 2023)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j514sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L457",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24624,
+      "bdid": 6,
+      "identifier": "Mac15,7",
+      "aNumbers": [
+        "A2991"
+      ],
+      "displayName": "MacBook Pro (16-inch, Nov 2023)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j516sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L458",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24625,
+      "bdid": 68,
+      "identifier": "Mac15,8",
+      "aNumbers": [
+        "A2992"
+      ],
+      "displayName": "MacBook Pro (14-inch, Nov 2023)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j514cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L459",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24625,
+      "bdid": 70,
+      "identifier": "Mac15,9",
+      "aNumbers": [
+        "A2991"
+      ],
+      "displayName": "MacBook Pro (16-inch, Nov 2023)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j516cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L460",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24626,
+      "bdid": 68,
+      "identifier": "Mac15,14",
+      "aNumbers": [
+        "A3143",
+        "A3389"
+      ],
+      "displayName": "Mac Studio (2025) · M3 Ultra",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j575dap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L465",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24628,
+      "bdid": 68,
+      "identifier": "Mac15,10",
+      "aNumbers": [
+        "A2992"
+      ],
+      "displayName": "MacBook Pro (14-inch, Nov 2023)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j514map",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L461",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24628,
+      "bdid": 70,
+      "identifier": "Mac15,11",
+      "aNumbers": [
+        "A2991"
+      ],
+      "displayName": "MacBook Pro (16-inch, Nov 2023)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j516map",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L462",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24640,
+      "bdid": 2,
+      "identifier": "Mac16,11",
+      "aNumbers": [
+        "A3239"
+      ],
+      "displayName": "Mac mini (2024) · M4 Pro",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j773sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L475",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24640,
+      "bdid": 4,
+      "identifier": "Mac16,8",
+      "aNumbers": [
+        "A3401"
+      ],
+      "displayName": "MacBook Pro (14-inch, 2024)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j614sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L472",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24640,
+      "bdid": 6,
+      "identifier": "Mac16,7",
+      "aNumbers": [
+        "A3403"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2024)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j616sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L471",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24641,
+      "bdid": 2,
+      "identifier": "Mac16,9",
+      "aNumbers": [
+        "A3143",
+        "A3389"
+      ],
+      "displayName": "Mac Studio (2025) · M4 Max",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j575cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L473",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24641,
+      "bdid": 4,
+      "identifier": "Mac16,6",
+      "aNumbers": [
+        "A3185"
+      ],
+      "displayName": "MacBook Pro (14-inch, 2024)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j614cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L470",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24641,
+      "bdid": 6,
+      "identifier": "Mac16,5",
+      "aNumbers": [
+        "A3186"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2024)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j616cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L469",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 2,
+      "identifier": "Mac17,16",
+      "aNumbers": [
+        "A3535"
+      ],
+      "displayName": "Mac mini (M5 Pro)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j873sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L492",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 4,
+      "identifier": "Mac17,11",
+      "aNumbers": [
+        "A3375"
+      ],
+      "displayName": "MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "k114cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L487",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 6,
+      "identifier": "Mac17,10",
+      "aNumbers": [
+        "A3376"
+      ],
+      "displayName": "MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "k116cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L486",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 8,
+      "identifier": "Mac17,9",
+      "aNumbers": [
+        "A3426"
+      ],
+      "displayName": "MacBook Pro (14-inch, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j714sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L485",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 10,
+      "identifier": "Mac17,7",
+      "aNumbers": [
+        "A3427"
+      ],
+      "displayName": "MacBook Pro (14-inch, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j714cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L483",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 12,
+      "identifier": "Mac17,8",
+      "aNumbers": [
+        "A3428"
+      ],
+      "displayName": "MacBook Pro (16-inch, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j716sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L484",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 14,
+      "identifier": "Mac17,6",
+      "aNumbers": [
+        "A3429"
+      ],
+      "displayName": "MacBook Pro (16-inch, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j716cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L482",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 16,
+      "identifier": "Mac17,14",
+      "aNumbers": [
+        "A3545"
+      ],
+      "displayName": "Mac Studio (M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j775cap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L490",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 18,
+      "identifier": "Mac17,15",
+      "aNumbers": [
+        "A3546"
+      ],
+      "displayName": "Mac Studio (M5 Ultra)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j775dap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L491",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 20,
+      "identifier": "Mac17,13",
+      "aNumbers": [
+        "A3468"
+      ],
+      "displayName": "MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "k114sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L489",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 24656,
+      "bdid": 22,
+      "identifier": "Mac17,12",
+      "aNumbers": [
+        "A3469"
+      ],
+      "displayName": "MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "k116sap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L488",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 7,
+      "identifier": "MacBookPro15,3",
+      "aNumbers": [
+        "A1990"
+      ],
+      "displayName": "MacBook Pro (15-inch, 2019)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,7",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L506",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 10,
+      "identifier": "iMacPro1,1",
+      "aNumbers": [
+        "A1862"
+      ],
+      "displayName": "iMac Pro (2017)",
+      "chipFamily": "T2",
+      "formFactor": "desktop",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,1",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L501",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 11,
+      "identifier": "MacBookPro15,1",
+      "aNumbers": [
+        "A1990"
+      ],
+      "displayName": "MacBook Pro (15-inch, 2019)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,3",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L502",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 12,
+      "identifier": "MacBookPro15,2",
+      "aNumbers": [
+        "A1989"
+      ],
+      "displayName": "MacBook Pro (13-inch, 2019, Four Thunderbolt 3 ports)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,4",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L503",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 14,
+      "identifier": "Macmini8,1",
+      "aNumbers": [
+        "A1993"
+      ],
+      "displayName": "Mac mini (2018)",
+      "chipFamily": "T2",
+      "formFactor": "desktop",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,5",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L504",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 15,
+      "identifier": "MacPro7,1",
+      "aNumbers": [
+        "A1991",
+        "A2304"
+      ],
+      "displayName": "Mac Pro (Rack, 2019)",
+      "chipFamily": "T2",
+      "formFactor": "desktop",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,6",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L505",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 23,
+      "identifier": "MacBookAir8,1",
+      "aNumbers": [
+        "A1932"
+      ],
+      "displayName": "MacBook Air (Retina, 13-inch, 2018)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,8",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L507",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 24,
+      "identifier": "MacBookPro15,4",
+      "aNumbers": [
+        "A2159"
+      ],
+      "displayName": "MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,10",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L508",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 34,
+      "identifier": "iMac20,1",
+      "aNumbers": [
+        "A2115"
+      ],
+      "displayName": "iMac (Retina 5K, 27-inch, 2020)",
+      "chipFamily": "T2",
+      "formFactor": "desktop",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,19",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L513",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 35,
+      "identifier": "iMac20,2",
+      "aNumbers": [
+        "A2115"
+      ],
+      "displayName": "iMac (Retina 5K, 27-inch, 2020)",
+      "chipFamily": "T2",
+      "formFactor": "desktop",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,20",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L514",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 55,
+      "identifier": "MacBookAir8,2",
+      "aNumbers": [
+        "A1932"
+      ],
+      "displayName": "MacBook Air (Retina, 13-inch, 2019)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,12",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L509",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 56,
+      "identifier": "MacBookPro16,4",
+      "aNumbers": [
+        "A2141"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2019)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,22",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L516",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 58,
+      "identifier": "MacBookPro16,1",
+      "aNumbers": [
+        "A2141"
+      ],
+      "displayName": "MacBook Pro (16-inch, 2019)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,14",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L510",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 59,
+      "identifier": "MacBookPro16,3",
+      "aNumbers": [
+        "A2289"
+      ],
+      "displayName": "MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,21",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L515",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 62,
+      "identifier": "MacBookPro16,2",
+      "aNumbers": [
+        "A2251"
+      ],
+      "displayName": "MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,16",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L512",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 32786,
+      "bdid": 63,
+      "identifier": "MacBookAir9,1",
+      "aNumbers": [
+        "A2179"
+      ],
+      "displayName": "MacBook Air (Retina, 13-inch, 2020)",
+      "chipFamily": "T2",
+      "formFactor": "notebook",
+      "restoreType": "bridgeos_online",
+      "dfuPortHint": "iBridge2,15",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L511",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33027,
+      "bdid": 34,
+      "identifier": "Macmini9,1",
+      "aNumbers": [
+        "A2348"
+      ],
+      "displayName": "Mac mini (M1, 2020)",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j274ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L431",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33027,
+      "bdid": 36,
+      "identifier": "MacBookPro17,1",
+      "aNumbers": [
+        "A2338"
+      ],
+      "displayName": "MacBook Pro (13-inch, M1, 2020)",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j293ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L432",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33027,
+      "bdid": 38,
+      "identifier": "MacBookAir10,1",
+      "aNumbers": [
+        "A2337"
+      ],
+      "displayName": "MacBook Air (M1, 2020)",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j313ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L437",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33027,
+      "bdid": 40,
+      "identifier": "iMac21,1",
+      "aNumbers": [
+        "A2438"
+      ],
+      "displayName": "iMac (24-inch, M1, 2021)（Four ports）",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j456ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L438",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33027,
+      "bdid": 42,
+      "identifier": "iMac21,2",
+      "aNumbers": [
+        "A2439"
+      ],
+      "displayName": "iMac (24-inch, M1, 2021)（Two ports）",
+      "chipFamily": "Apple Silicon M1",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j457ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L439",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33042,
+      "bdid": 36,
+      "identifier": "Mac14,3",
+      "aNumbers": [
+        "A2686"
+      ],
+      "displayName": "Mac mini (2023) · M2",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j473ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L444",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33042,
+      "bdid": 40,
+      "identifier": "Mac14,2",
+      "aNumbers": [
+        "A2681"
+      ],
+      "displayName": "MacBook Air (M2, 2022)",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j413ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L442",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33042,
+      "bdid": 42,
+      "identifier": "Mac14,7",
+      "aNumbers": [
+        "A2338"
+      ],
+      "displayName": "MacBook Pro (13-inch, M2, 2022)",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j493ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L443",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33042,
+      "bdid": 46,
+      "identifier": "Mac14,15",
+      "aNumbers": [
+        "A2941"
+      ],
+      "displayName": "MacBook Air (15-inch, M2, 2023)",
+      "chipFamily": "Apple Silicon M2",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j415ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L453",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33058,
+      "bdid": 34,
+      "identifier": "Mac15,3",
+      "aNumbers": [
+        "A2918"
+      ],
+      "displayName": "MacBook Pro (14-inch, Nov 2023)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j504ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L454",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33058,
+      "bdid": 40,
+      "identifier": "Mac15,4",
+      "aNumbers": [
+        "A2873"
+      ],
+      "displayName": "iMac (24-inch, 2023, Two ports)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j433ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L455",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33058,
+      "bdid": 42,
+      "identifier": "Mac15,5",
+      "aNumbers": [
+        "A2874"
+      ],
+      "displayName": "iMac (24-inch, 2023, Four ports)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j434ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L456",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33058,
+      "bdid": 48,
+      "identifier": "Mac15,12",
+      "aNumbers": [
+        "A3113"
+      ],
+      "displayName": "MacBook Air (13-inch, M3, 2024)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j613ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L463",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33058,
+      "bdid": 50,
+      "identifier": "Mac15,13",
+      "aNumbers": [
+        "A3114"
+      ],
+      "displayName": "MacBook Air (15-inch, M3, 2024)",
+      "chipFamily": "Apple Silicon M3",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j615ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L464",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33074,
+      "bdid": 34,
+      "identifier": "Mac16,1",
+      "aNumbers": [
+        "A3112"
+      ],
+      "displayName": "MacBook Pro (14-inch, 2024)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j604ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L466",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33074,
+      "bdid": 36,
+      "identifier": "Mac16,2",
+      "aNumbers": [
+        "A3247"
+      ],
+      "displayName": "iMac (24-inch, 2024, Two ports)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j623ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L467",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33074,
+      "bdid": 38,
+      "identifier": "Mac16,3",
+      "aNumbers": [
+        "A3137"
+      ],
+      "displayName": "iMac (24-inch, 2024, Four ports)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j624ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L468",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33074,
+      "bdid": 42,
+      "identifier": "Mac16,10",
+      "aNumbers": [
+        "A3238"
+      ],
+      "displayName": "Mac mini (2024) · M4",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j773gap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L474",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33074,
+      "bdid": 44,
+      "identifier": "Mac16,12",
+      "aNumbers": [
+        "A3240"
+      ],
+      "displayName": "MacBook Air (13-inch, M4, 2025)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j713ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L476",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33074,
+      "bdid": 46,
+      "identifier": "Mac16,13",
+      "aNumbers": [
+        "A3241"
+      ],
+      "displayName": "MacBook Air (15-inch, M4, 2025)",
+      "chipFamily": "Apple Silicon M4",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j715ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L477",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33088,
+      "bdid": 100,
+      "identifier": "Mac17,5",
+      "aNumbers": [
+        "A3404"
+      ],
+      "displayName": "MacBook Neo (13-inch) (A18 Pro)",
+      "chipFamily": "Apple Silicon",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j700ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L481",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33090,
+      "bdid": 34,
+      "identifier": "Mac17,2",
+      "aNumbers": [
+        "A3434"
+      ],
+      "displayName": "MacBook Pro (14-inch, M5)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j704ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L478",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33090,
+      "bdid": 36,
+      "identifier": "Mac17,3",
+      "aNumbers": [
+        "A3449"
+      ],
+      "displayName": "MacBook Air (13-inch, M5)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j813ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L479",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33090,
+      "bdid": 38,
+      "identifier": "Mac17,4",
+      "aNumbers": [
+        "A3448"
+      ],
+      "displayName": "MacBook Air (15-inch, M5)",
+      "chipFamily": "Apple Silicon M5",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j815ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L480",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33106,
+      "bdid": 34,
+      "identifier": "Mac18,1",
+      "aNumbers": [
+        "A3536"
+      ],
+      "displayName": "MacBook Pro (14-inch, M6)",
+      "chipFamily": "Apple Silicon M6",
+      "formFactor": "notebook",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j804ap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L493",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33106,
+      "bdid": 36,
+      "identifier": "Mac18,5",
+      "aNumbers": [
+        "A3534"
+      ],
+      "displayName": "Mac mini (M6)",
+      "chipFamily": "Apple Silicon M6",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j873gap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L495",
+      "verification": "public_catalog"
+    },
+    {
+      "cpid": 33106,
+      "bdid": 38,
+      "identifier": "Mac18,2",
+      "aNumbers": [
+        "A3589",
+        "A3590"
+      ],
+      "displayName": "iMac (24-inch, M6, Two ports)",
+      "chipFamily": "Apple Silicon M6",
+      "formFactor": "desktop",
+      "restoreType": "universal_mac_ipsw",
+      "dfuPortHint": "j833ctap",
+      "source": "https://github.com/libimobiledevice/libirecovery/blob/3301fe7d834a485b368cd7edf20f7535d6d598b4/src/libirecovery.c#L494",
+      "verification": "public_catalog"
+    }
+  ]
+}
