@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mra.local/diagnostic-schema-v1.json",
+  "title": "MRA DiagnosticRuleFile",
+  "type": "object",
+  "required": ["schemaVersion", "rules"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "rules": {"type": "array", "items": {"$ref": "#/$defs/rule"}}
+  },
+  "$defs": {
+    "trigger": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "kind": {"enum": ["log_regex", "leaf_stall"]},
+        "regex": {"type": ["string", "null"]},
+        "leafStep": {"type": ["string", "null"]},
+        "minimumSilenceSeconds": {"type": ["number", "null"], "minimum": 0}
+      }
+    },
+    "recommendation": {
+      "type": "object",
+      "required": ["order", "category", "text", "confidence"],
+      "properties": {
+        "order": {"type": "integer", "minimum": 0},
+        "category": {"type": "string"},
+        "text": {"type": "string"},
+        "confidence": {"enum": ["hardware_verified", "common_direction"]}
+      }
+    },
+    "rule": {
+      "type": "object",
+      "required": ["id", "module", "triggers", "recommendations", "confidence"],
+      "properties": {
+        "id": {"type": "string"},
+        "module": {"type": "string"},
+        "chipFamily": {"type": ["string", "null"]},
+        "triggers": {"type": "array", "items": {"$ref": "#/$defs/trigger"}},
+        "recommendations": {"type": "array", "items": {"$ref": "#/$defs/recommendation"}},
+        "confidence": {"enum": ["hardware_verified", "common_direction"]},
+        "notes": {"type": ["string", "null"]},
+        "enabled": {"type": ["boolean", "null"]}
+      }
+    }
+  }
+}

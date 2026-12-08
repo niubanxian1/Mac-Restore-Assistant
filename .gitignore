@@ -1,32 +1,18 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.venv/
-venv/
-.env
-.env.*
-!.env.example
-build/
-dist/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Editors
-.vscode/
-.idea/
-
-# Swift Package Manager / Xcode
+App/.build/
 .build/
-.build-*/
-.swiftpm/
+build/
+build-*/
 DerivedData/
+*.xcresult
+*.swp
+*.tmp
+*.zip.tmp
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+_inputs/
+generated/
+evidence/
+delivery_*/
+QAApps/

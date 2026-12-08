@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "mcdp29xx.firmware-update-failed",
+      "module": "mcdp29xx",
+      "chipFamily": "CD3217/CD3218",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(update_mcdp29xx.*(fail|returned [1-9])|mcdp29xx.*(firmware|dfu).*(fail|error|abort))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_mcdp29xx",
+          "minimumSilenceSeconds": 90
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先测 USB-C 端口 PP1V8、PP3V3 与 VBUS 充电轨的电压及对地阻抗，排除供电或短路异常。",
+          "confidence": "hardware_verified"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 CD3217/CD3218 周边 I2C SCL/SDA、USB-C 排线与端口焊点，排除总线开路或短路。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "供电与总线正常后，按维修资料对 mcdp29xx 控制器重植或更换，再重新 Restore 复测。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "硬件验证标记仅表示该排查方向在既有维修知识中反复确认，仍须以本机实测为准。",
+      "enabled": true
+    },
+    {
+      "id": "mcdp29xx.i2c-bus-timeout",
+      "module": "mcdp29xx",
+      "chipFamily": "CD3217/CD3218",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(mcdp29xx|cd321[578]).*(i2c|aux).*(timeout|no ack|nack|error)"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_mcdp29xx",
+          "minimumSilenceSeconds": 30
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "确认 USB-C 端口供电与 1V8 常开轨稳定，排除欠压导致的 I2C 无响应。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "重点检查 mcdp29xx I2C SCL/SDA 上拉电阻、走线与端口连接器焊点，排除虚焊或断线。",
+          "confidence": "hardware_verified"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "总线波形正常仍超时，按维修资料更换 mcdp29xx 控制器并复测。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "静默 30s 起报，持续 90s 会升级为固件更新失败方向。",
+      "enabled": true
+    },
+    {
+      "id": "ace.firmware-update-failed",
+      "module": "ace",
+      "chipFamily": "ACE",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(update_ace\\b.*(fail|returned [1-9])|\\bace\\b.*(firmware|dfu).*(fail|error))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_ace",
+          "minimumSilenceSeconds": 90
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先确认主电源轨与 ACE 供电域电压正常，排除掉电或欠压。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 ACE 相关 SPI/I2C 总线与连接器焊点，排除通信链路异常。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "供电与总线正常时，按维修资料对 ACE 控制器重植或更换。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "方向性建议；供电与总线未确认前不要反复 Restore。",
+      "enabled": true
+    },
+    {
+      "id": "ace.communication-timeout",
+      "module": "ace",
+      "chipFamily": "ACE",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)\\bace\\b.*(timeout|no response|communication.*(fail|error)|comm.*(fail|error))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_ace",
+          "minimumSilenceSeconds": 30
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "复测 ACE 供电域与复位信号，确认不是掉电导致的通信超时。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 ACE 通信总线（SPI/I2C）走线、上拉与连接器，排除链路中断。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "通信链路正常但持续无响应，按维修资料更换 ACE 控制器。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "静默 30s 起报，持续 90s 升级为固件更新失败方向。",
+      "enabled": true
+    },
+    {
+      "id": "ans2.firmware-update-failed",
+      "module": "ans2",
+      "chipFamily": "ANS2",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(update_ans2.*(fail|returned [1-9])|ans2.*(firmware|controller).*(fail|error))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_ans2",
+          "minimumSilenceSeconds": 90
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先测 NAND VCC/VCCQ 与 ANS2 核心供电轨，排除供电异常。",
+          "confidence": "hardware_verified"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 NAND 通道走线与 ANS2 周边连接器焊点，排除通道开路。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "供电与通道正常仍失败时，按维修知识评估 ANS2 控制器或 NAND 封装虚焊并重植。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "NAND/ANS2 异常可能导致 Restore 卡在 update_ans2；供电未确认前勿重复刷机。",
+      "enabled": true
+    },
+    {
+      "id": "ans2.nand-channel-error",
+      "module": "ans2",
+      "chipFamily": "ANS2",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)((ans2|nand).*(channel|ecc|crc|bad block).*(fail|error|timeout)|(nand|ans2).*(read|program).*(fail|error))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_ans2",
+          "minimumSilenceSeconds": 30
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先确认 NAND VCC/VCCQ 与 ANS2 供电稳定，再排查通道错误。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 NAND 数据/控制通道与 ECC 报错分布，判断是单通道还是整体链路问题。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "确认非供电或通道问题后，按维修资料处理 ANS2 或 NAND 封装。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "通道错误可能由 NAND 颗粒或 ANS2 侧问题引起，需结合 ECC 分布判断。",
+      "enabled": true
+    },
+    {
+      "id": "sep.firmware-update-failed",
+      "module": "sep",
+      "chipFamily": "SEP",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(update_sep\\b.*(fail|returned [1-9])|\\bsep\\b.*(boot|firmware|init).*(fail|error))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_sep",
+          "minimumSilenceSeconds": 90
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先确认 SEP 供电域与复位时序正常，排除掉电导致的启动失败。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 SEP 与 SoC 之间的通信链路与焊点，排除连接异常。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "供电与链路正常仍失败时，按维修资料评估 SEP/SoC 侧故障。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "SEP 异常可能影响设备身份与加密功能，未确认前不要反复 Restore。",
+      "enabled": true
+    },
+    {
+      "id": "sep.auth-or-boot-failure",
+      "module": "sep",
+      "chipFamily": "SEP",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)\\bsep\\b.*(auth|signature|panic|boot).*(fail|error|denied)"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_sep",
+          "minimumSilenceSeconds": 30
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先测 SoC/SEP 供电与复位，排除供电时序异常。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 SEP 相关总线与焊接，确认信号完整。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "硬件链路确认后仍鉴权或启动失败，按维修资料评估 SoC/SEP 级故障。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "鉴权类失败需先排除供电与总线，再考虑芯片级处理。",
+      "enabled": true
+    },
+    {
+      "id": "pmu.firmware-update-failed",
+      "module": "pmu",
+      "chipFamily": "PMU",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(update_pmu.*(fail|returned [1-9])|\\bpmu\\b.*(firmware|dfu).*(fail|error))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_pmu",
+          "minimumSilenceSeconds": 90
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先用万用表确认 PMU 各电源轨与 PPBUS 电压正常，排除供电根因。",
+          "confidence": "hardware_verified"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 PMU SMBus/I2C 与使能信号走线，排除通信异常。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "供电与总线正常仍失败，按维修资料对 PMU 重植或更换。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "电源类故障必须先量电压再谈芯片级维修。",
+      "enabled": true
+    },
+    {
+      "id": "pmu.rail-sequencing-timeout",
+      "module": "pmu",
+      "chipFamily": "PMU",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)\\bpmu\\b.*(i2c|smbus|power sequence|rail|sequenc).*(fail|error|timeout)"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_pmu",
+          "minimumSilenceSeconds": 30
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "按电源时序表逐轨测量 PPBUS、PP3V3、PP1V8 等，定位首个掉电轨。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 PMU 与 SMC/EC 之间的 SMBus 通信与复位信号。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "时序与通信正常仍异常时，按维修资料评估 PMU。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "先定位首个异常电源轨，避免直接更换 PMU。",
+      "enabled": true
+    },
+    {
+      "id": "sensor.calibration-failed",
+      "module": "sensor",
+      "chipFamily": "Sensor Hub",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(update_sensor.*(fail|returned [1-9])|\\bsensor\\b.*(calibrat|als|ambient|proximity).*(fail|error))"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_sensor",
+          "minimumSilenceSeconds": 90
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "先确认传感器供电轨与复位信号正常，排除供电或复位异常。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查传感器 I2C/SPI 总线、排线与连接器，排除通信中断。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "供电与总线正常仍校准失败，按维修资料更换对应传感器模组。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "校准失败通常先查连接与供电，再考虑更换模组。",
+      "enabled": true
+    },
+    {
+      "id": "sensor.hub-timeout",
+      "module": "sensor",
+      "chipFamily": "Sensor Hub",
+      "triggers": [
+        {
+          "kind": "log_regex",
+          "regex": "(?i)(\\bsensor\\b|\\bals[0-9]?\\b).*(hub|timeout|no data|not respond|no response)"
+        },
+        {
+          "kind": "leaf_stall",
+          "leafStep": "update_sensor",
+          "minimumSilenceSeconds": 30
+        }
+      ],
+      "recommendations": [
+        {
+          "order": 0,
+          "category": "power",
+          "text": "确认传感器 Hub 供电与复位正常，排除掉电或复位拉低。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 1,
+          "category": "bus",
+          "text": "检查 Hub 到 SoC 的总线与排线连接，排除链路中断。",
+          "confidence": "common_direction"
+        },
+        {
+          "order": 2,
+          "category": "chip",
+          "text": "链路正常仍无数据，按维修资料更换传感器或 Hub 模组。",
+          "confidence": "common_direction"
+        }
+      ],
+      "confidence": "common_direction",
+      "notes": "静默 30s 起报，持续 90s 升级为校准失败方向。",
+      "enabled": true
+    }
+  ]
+}
